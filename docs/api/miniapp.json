@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:15:59+08:00",
-  "snapshot_id": "2026-12-24-20",
+  "generated_at": "2026-12-25T01:36:17+08:00",
+  "snapshot_id": "2026-12-25-01",
   "health": {
     "enabled_count": 16,
     "healthy_count": 15,
@@ -21,9 +21,9 @@
         "failures": 1,
         "success_rate": 0.0,
         "consecutive_failures": 1,
-        "last_attempt_at": "2026-12-24T20:15:59+08:00",
+        "last_attempt_at": "2026-12-25T01:36:17+08:00",
         "last_success_at": "",
-        "last_duration_ms": 104,
+        "last_duration_ms": 135,
         "last_item_count": 0,
         "last_error": "403 Client Error: Blocked for url: https://old.reddit.com/r/popular/.json?limit=30",
         "state": "failing"
@@ -31,43 +31,22 @@
     ],
     "slow_platforms": [
       {
-        "platform": "kr36",
-        "name": "36氪热榜",
-        "enabled": true,
-        "has_fetcher": true,
-        "cached": true,
-        "updated_at": "2026-12-24T12:15:59",
-        "cache_updated_at": "2026-12-24T20:15:59+08:00",
-        "cache_age_seconds": 0,
-        "attempts": 1,
-        "successes": 1,
-        "failures": 0,
-        "success_rate": 1.0,
-        "consecutive_failures": 0,
-        "last_attempt_at": "2026-12-24T20:15:59+08:00",
-        "last_success_at": "2026-12-24T20:15:59+08:00",
-        "last_duration_ms": 4978,
-        "last_item_count": 30,
-        "last_error": "",
-        "state": "healthy"
-      },
-      {
         "platform": "sspai",
         "name": "少数派",
         "enabled": true,
         "has_fetcher": true,
         "cached": true,
-        "updated_at": "2026-12-24T12:15:59",
-        "cache_updated_at": "2026-12-24T20:15:59+08:00",
+        "updated_at": "2026-12-24T17:36:17",
+        "cache_updated_at": "2026-12-25T01:36:17+08:00",
         "cache_age_seconds": 0,
         "attempts": 1,
         "successes": 1,
         "failures": 0,
         "success_rate": 1.0,
         "consecutive_failures": 0,
-        "last_attempt_at": "2026-12-24T20:15:59+08:00",
-        "last_success_at": "2026-12-24T20:15:59+08:00",
-        "last_duration_ms": 4286,
+        "last_attempt_at": "2026-12-25T01:36:17+08:00",
+        "last_success_at": "2026-12-25T01:36:17+08:00",
+        "last_duration_ms": 1959,
         "last_item_count": 20,
         "last_error": "",
         "state": "healthy"
@@ -78,18 +57,39 @@
         "enabled": true,
         "has_fetcher": true,
         "cached": true,
-        "updated_at": "2026-12-24T12:15:55",
-        "cache_updated_at": "2026-12-24T20:15:59+08:00",
+        "updated_at": "2026-12-24T17:36:16",
+        "cache_updated_at": "2026-12-25T01:36:17+08:00",
         "cache_age_seconds": 0,
         "attempts": 1,
         "successes": 1,
         "failures": 0,
         "success_rate": 1.0,
         "consecutive_failures": 0,
-        "last_attempt_at": "2026-12-24T20:15:59+08:00",
-        "last_success_at": "2026-12-24T20:15:59+08:00",
-        "last_duration_ms": 1861,
+        "last_attempt_at": "2026-12-25T01:36:17+08:00",
+        "last_success_at": "2026-12-25T01:36:17+08:00",
+        "last_duration_ms": 1891,
         "last_item_count": 30,
+        "last_error": "",
+        "state": "healthy"
+      },
+      {
+        "platform": "weixin",
+        "name": "澎湃热榜",
+        "enabled": true,
+        "has_fetcher": true,
+        "cached": true,
+        "updated_at": "2026-12-24T17:36:16",
+        "cache_updated_at": "2026-12-25T01:36:17+08:00",
+        "cache_age_seconds": 0,
+        "attempts": 1,
+        "successes": 1,
+        "failures": 0,
+        "success_rate": 1.0,
+        "consecutive_failures": 0,
+        "last_attempt_at": "2026-12-25T01:36:17+08:00",
+        "last_success_at": "2026-12-25T01:36:17+08:00",
+        "last_duration_ms": 1412,
+        "last_item_count": 20,
         "last_error": "",
         "state": "healthy"
       }
@@ -103,40 +103,40 @@
         {
           "platform": "weibo",
           "platform_name": "微博热搜",
-          "title": "后会友期大结局集体破防",
-          "url": "https://s.weibo.com/weibo?q=%23后会友期大结局集体破防%23",
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%23",
           "rank": 1,
           "hot": null
         },
         {
           "platform": "weibo",
           "platform_name": "微博热搜",
-          "title": "央视起底社保挂靠代缴",
-          "url": "https://s.weibo.com/weibo?q=%23央视起底社保挂靠代缴%23",
+          "title": "PEL退票公告",
+          "url": "https://s.weibo.com/weibo?q=%23PEL退票公告%23",
           "rank": 2,
           "hot": null
         },
         {
           "platform": "zhihu",
           "platform_name": "知乎热榜",
-          "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
-          "url": "https://www.zhihu.com/question/2118841398103502849",
+          "title": "如何评价孟加拉国官宣采购 20 架歼 -10？",
+          "url": "https://www.zhihu.com/question/2119447316532876945",
           "rank": 1,
           "hot": null
         },
         {
           "platform": "zhihu",
           "platform_name": "知乎热榜",
-          "title": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
-          "url": "https://www.zhihu.com/question/2118777265102251018",
+          "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
+          "url": "https://www.zhihu.com/question/2119392097870540933",
           "rank": 2,
           "hot": null
         },
         {
           "platform": "baidu",
           "platform_name": "百度热搜",
-          "title": "中国经济无惧风浪挺立潮头",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%97%A0%E6%83%A7%E9%A3%8E%E6%B5%AA%E6%8C%BA%E7%AB%8B%E6%BD%AE%E5%A4%B4&sa=fyb_news&rsv_dl=fyb_news",
+          "title": "赓续文明薪火 奋楫时代新程",
+          "url": "https://www.baidu.com/s?wd=%E8%B5%93%E7%BB%AD%E6%96%87%E6%98%8E%E8%96%AA%E7%81%AB+%E5%A5%8B%E6%A5%AB%E6%97%B6%E4%BB%A3%E6%96%B0%E7%A8%8B&sa=fyb_news&rsv_dl=fyb_news",
           "rank": 1,
           "hot": null
         }
@@ -157,8 +157,8 @@
         {
           "platform": "hackernews",
           "platform_name": "HackerNews",
-          "title": "Judge Bans Meta Glasses Effective Immediately",
-          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "title": "The Hackintosh Is Back",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
           "rank": 2,
           "hot": null
         },
@@ -203,8 +203,8 @@
         {
           "platform": "twitter",
           "platform_name": "Twitter/X",
-          "title": "#arizonatwt",
-          "url": "https://twitter.com/search?q=%23arizonatwt",
+          "title": "Santa",
+          "url": "https://twitter.com/search?q=Santa",
           "rank": 2,
           "hot": null
         }
@@ -221,14 +221,24 @@
           "name": "微博热搜",
           "icon": "🔥",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "后会友期大结局集体破防",
-              "url": "https://s.weibo.com/weibo?q=%23后会友期大结局集体破防%23",
+              "title": "PEL",
+              "url": "https://s.weibo.com/weibo?q=%23PEL%23",
+              "hot_value": "",
+              "category": "沸",
+              "cover_img": "",
+              "trend": "new",
+              "rank_change": null
+            },
+            {
+              "rank": 2,
+              "title": "PEL退票公告",
+              "url": "https://s.weibo.com/weibo?q=%23PEL退票公告%23",
               "hot_value": "",
               "category": "新",
               "cover_img": "",
@@ -236,9 +246,9 @@
               "rank_change": null
             },
             {
-              "rank": 2,
-              "title": "央视起底社保挂靠代缴",
-              "url": "https://s.weibo.com/weibo?q=%23央视起底社保挂靠代缴%23",
+              "rank": 3,
+              "title": "让世界看见我们的节日",
+              "url": "https://s.weibo.com/weibo?q=%23让世界看见我们的节日%23",
               "hot_value": "",
               "category": "",
               "cover_img": "",
@@ -246,19 +256,9 @@
               "rank_change": null
             },
             {
-              "rank": 3,
-              "title": "探访武夷山国家公园",
-              "url": "https://s.weibo.com/weibo?q=%23探访武夷山国家公园%23",
-              "hot_value": "",
-              "category": "新",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
               "rank": 4,
-              "title": "谁和李乃文一样玩三国志战略版",
-              "url": "https://s.weibo.com/weibo?q=%23谁和李乃文一样玩三国志战略版%23",
+              "title": "卫健局介入15岁少年做CT摔落后身亡",
+              "url": "https://s.weibo.com/weibo?q=%23卫健局介入15岁少年做CT摔落后身亡%23",
               "hot_value": "",
               "category": "",
               "cover_img": "",
@@ -267,8 +267,8 @@
             },
             {
               "rank": 5,
-              "title": "厉娜被易立竞看穿了",
-              "url": "https://s.weibo.com/weibo?q=%23厉娜被易立竞看穿了%23",
+              "title": "难怪女明星无论多瘦脸都是饱满的",
+              "url": "https://s.weibo.com/weibo?q=%23难怪女明星无论多瘦脸都是饱满的%23",
               "hot_value": "",
               "category": "",
               "cover_img": "",
@@ -277,30 +277,30 @@
             },
             {
               "rank": 6,
-              "title": "腾讯龙虾只活了9个月",
-              "url": "https://s.weibo.com/weibo?q=%23腾讯龙虾只活了9个月%23",
+              "title": "金晨团队让她不要再提节目了",
+              "url": "https://s.weibo.com/weibo?q=%23金晨团队让她不要再提节目了%23",
               "hot_value": "",
-              "category": "",
+              "category": "新",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 7,
-              "title": "AI一天 人间一年",
-              "url": "https://s.weibo.com/weibo?q=%23AI一天 人间一年%23",
+              "title": "金靖生产后不让张凌赫探望自己",
+              "url": "https://s.weibo.com/weibo?q=%23金靖生产后不让张凌赫探望自己%23",
               "hot_value": "",
-              "category": "",
+              "category": "热",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 8,
-              "title": "今日辟谣",
-              "url": "https://s.weibo.com/weibo?q=%23今日辟谣%23",
+              "title": "胡先煦李宛妲做客刘畊宏直播间",
+              "url": "https://s.weibo.com/weibo?q=%23胡先煦李宛妲做客刘畊宏直播间%23",
               "hot_value": "",
-              "category": "",
+              "category": "新",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
@@ -312,87 +312,87 @@
           "name": "知乎热榜",
           "icon": "💡",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
-              "url": "https://www.zhihu.com/question/2118841398103502849",
-              "hot_value": "633 万热度",
-              "category": "12 月 22 日消息，上海市土地交易事务中心显示，汇智观云（上海）科技有限公司 12 月 21 日以 23.32 亿元",
-              "cover_img": "https://pic2.zhimg.com/50/v2-1a350c56d4c676601a46f56c91e1fde9_b.jpg",
-              "trend": "new",
-              "rank_change": null
+              "title": "如何评价孟加拉国官宣采购 20 架歼 -10？",
+              "url": "https://www.zhihu.com/question/2119447316532876945",
+              "hot_value": "1087 万热度",
+              "category": "孟加拉国空军已经与中国签署政府间协议，将采购 20 架歼 -10CE 多用途战斗机，怎么看待这件事？",
+              "cover_img": "https://pic1.zhimg.com/50/v2-20fdfadea8f66ad0068294d22a376bc6_b.jpg",
+              "trend": "up",
+              "rank_change": 5
             },
             {
               "rank": 2,
-              "title": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
-              "url": "https://www.zhihu.com/question/2118777265102251018",
-              "hot_value": "628 万热度",
-              "category": "近日，黑龙江，一名男童直到 4 岁仍无法正常开口说话。妈妈自责表示，孩子从 4 个月大开始就看动画片，一直看到 4 岁，",
-              "cover_img": "https://picx.zhimg.com/80/v2-a7e9831a845cf6e54e7e4b28bc5be207_720w.webp?source=1def8aca",
+              "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
+              "url": "https://www.zhihu.com/question/2119392097870540933",
+              "hot_value": "758 万热度",
+              "category": "12 月 24 日，腾讯 Qclaw 官网显示，Qclaw 已于今日 0 时正式停止运营。 2026 年 3 月，腾讯电",
+              "cover_img": "https://pic3.zhimg.com/50/v2-89fe067100f0bebccb4bb4114cf15542_b.jpg",
               "trend": "up",
-              "rank_change": 26
+              "rank_change": 1
             },
             {
               "rank": 3,
-              "title": "腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？",
-              "url": "https://www.zhihu.com/question/2119392097870540933",
-              "hot_value": "525 万热度",
-              "category": "12 月 24 日，腾讯 Qclaw 官网显示，Qclaw 已于今日 0 时正式停止运营。 2026 年 3 月，腾讯电",
-              "cover_img": "https://pic3.zhimg.com/50/v2-89fe067100f0bebccb4bb4114cf15542_b.jpg",
+              "title": "收养「宫百万」的救助中心开通国内账号，发文称「从未索要钱财」，说法可信吗？白虎后续能得到妥善安置吗？",
+              "url": "https://www.zhihu.com/question/2119492512750515596",
+              "hot_value": "578 万热度",
+              "category": "据潇湘晨报，12 月 24 日，救助白虎「宫百万」的乌克兰野生动物救助中心，在国内开通账号。截至发稿，该账号仅发布两条动",
+              "cover_img": "https://pica.zhimg.com/v2-48f73424783da67925dfcf862eed4053.png",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 4,
-              "title": "曝宝马 5 系国补后裸车 22.98 万，是真的吗？这种极限低价宣传是诚意还是噱头？",
-              "url": "https://www.zhihu.com/question/2118377469606748554",
-              "hot_value": "428 万热度",
-              "category": "[图片]",
-              "cover_img": "https://pic1.zhimg.com/50/v2-a9aae825f8fc3f189c1947f4ae780304_b.jpg",
-              "trend": "new",
-              "rank_change": null
+              "title": "从瑞幸到大宝，沈阳保洁大叔的时尚大片为什么如此出圈？为什么有些人不穿奢侈品也能自带贵气？",
+              "url": "https://www.zhihu.com/question/2118789949931774972",
+              "hot_value": "473 万热度",
+              "category": "[2 张图片]",
+              "cover_img": "https://picx.zhimg.com/v2-66df6a910413c32834d49381c77024c3.png",
+              "trend": "up",
+              "rank_change": 3
             },
             {
               "rank": 5,
               "title": "东北方言「干啥」，是否已经在全国范围替代了「干什么」、「做什么」？",
               "url": "https://www.zhihu.com/question/1922216938060355088",
-              "hot_value": "370 万热度",
+              "hot_value": "441 万热度",
               "category": "",
               "cover_img": "https://picx.zhimg.com/v2-82282c442cc727651f4799a81fe962d8.png",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 6,
-              "title": "如何评价孟加拉国官宣采购 20 架歼 -10？",
-              "url": "https://www.zhihu.com/question/2119447316532876945",
-              "hot_value": "341 万热度",
-              "category": "孟加拉国空军已经与中国签署政府间协议，将采购 20 架歼 -10CE 多用途战斗机，怎么看待这件事？",
-              "cover_img": "https://pic1.zhimg.com/50/v2-20fdfadea8f66ad0068294d22a376bc6_b.jpg",
+              "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
+              "url": "https://www.zhihu.com/question/2119460478824996971",
+              "hot_value": "410 万热度",
+              "category": "国内模型团队算力排名（B300）等效 第一. 字节 约 35 万颗 第二. 千问 约 11 万颗 第三. 腾讯混元 约 ",
+              "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 7,
-              "title": "从瑞幸到大宝，沈阳保洁大叔的时尚大片为什么如此出圈？为什么有些人不穿奢侈品也能自带贵气？",
-              "url": "https://www.zhihu.com/question/2118789949931774972",
-              "hot_value": "312 万热度",
-              "category": "[2 张图片]",
-              "cover_img": "https://picx.zhimg.com/v2-66df6a910413c32834d49381c77024c3.png",
-              "trend": "new",
-              "rank_change": null
+              "title": "雷军称手机市场竞争难度远超汽车，厂商市场份额相差无几，为什么手机行业这么卷，但消费者换机欲望越来越小？",
+              "url": "https://www.zhihu.com/question/2119409275697227471",
+              "hot_value": "340 万热度",
+              "category": "IT 之家 12 月 23 日消息，小米创办人、董事长兼 CEO 雷军此前在访谈中谈及手机市场和汽车市场竞争的视频再度爆",
+              "cover_img": "https://picx.zhimg.com/80/v2-0aeeb931c0bb34f00cc118257b501090_720w.webp?source=1def8aca",
+              "trend": "up",
+              "rank_change": 13
             },
             {
               "rank": 8,
-              "title": "潘石屹会补交税款吗？",
-              "url": "https://www.zhihu.com/question/2119145855152346543",
-              "hot_value": "268 万热度",
-              "category": "",
-              "cover_img": "https://picx.zhimg.com/v2-e5dbc255ed58e3a6a9cbb519b2693946.png",
+              "title": "胖东来就卡蓓诺洗发水再发声，称产品没有问题，但不符合胖东来近年选品标准，将追责不实传言，如何看待此事？",
+              "url": "https://www.zhihu.com/question/2119484573268571232",
+              "hot_value": "308 万热度",
+              "category": "12 月 24 日，胖东来发布关于「卡蓓诺洗发水」的说明（二），公布了胖东来近 8 年来该洗发水的销售金额及毛利率。说明",
+              "cover_img": "https://pic2.zhimg.com/50/v2-2ee7ab46a43eeb858030a7ac3d945f3d_b.jpg",
               "trend": "new",
               "rank_change": null
             }
@@ -403,37 +403,37 @@
           "name": "百度热搜",
           "icon": "🔍",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:55",
+          "updated_at": "2026-12-24T17:36:16",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "中国经济无惧风浪挺立潮头",
-              "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%97%A0%E6%83%A7%E9%A3%8E%E6%B5%AA%E6%8C%BA%E7%AB%8B%E6%BD%AE%E5%A4%B4&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7904449",
-              "category": "习近平同志在《之江新语》中鲜明提出：“推进经济发展是政绩，维护社会和谐稳定同样是政绩。”再看当下中国",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/d03348d3fd321f25194f6fc227b89e6d",
+              "title": "赓续文明薪火 奋楫时代新程",
+              "url": "https://www.baidu.com/s?wd=%E8%B5%93%E7%BB%AD%E6%96%87%E6%98%8E%E8%96%AA%E7%81%AB+%E5%A5%8B%E6%A5%AB%E6%97%B6%E4%BB%A3%E6%96%B0%E7%A8%8B&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7904506",
+              "category": "“看五百年的中国去北京”。绵延的都城史，沉淀在中轴线、胡同街巷与广场碑文之间，家国记忆、历史转折、文",
+              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/d9bd362791b9221c2b2ba91edfe82476",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 2,
-              "title": "孙绍骋被通报：违规出入私人会所",
-              "url": "https://www.baidu.com/s?wd=%E5%AD%99%E7%BB%8D%E9%AA%8B%E8%A2%AB%E9%80%9A%E6%8A%A5%EF%BC%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%85%A5%E7%A7%81%E4%BA%BA%E4%BC%9A%E6%89%80&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7807871",
-              "category": "日前，中央纪委国家监委对6起违反中央八项规定精神典型问题进行公开通报。其中，十四届全国人大社会建设委",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/dad020df576501d61761f26e6d4be4d8",
+              "title": "国内机票价格大跳水",
+              "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%86%85%E6%9C%BA%E7%A5%A8%E4%BB%B7%E6%A0%BC%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7809752",
+              "category": "最近一段时间，国内多个主要城市间机票价格大跳水。2026年12月24日至2027年元旦期间，武汉、上",
+              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/db4df38d1504acd9e6740d6eab5a721a",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 3,
-              "title": "雷军打卡小米冰雕 游客打卡雷军",
-              "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%86%9B%E6%89%93%E5%8D%A1%E5%B0%8F%E7%B1%B3%E5%86%B0%E9%9B%95+%E6%B8%B8%E5%AE%A2%E6%89%93%E5%8D%A1%E9%9B%B7%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7713693",
-              "category": "近日，雷军现身哈尔滨冰雪大世界，打卡小米澎程N90叠叠乐冰雕，一拍照就摆出“成功人士”pose，全程",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/2b333d6a88a791100ad7b99f5b685416",
+              "title": "中国小学生数量前10省份出炉",
+              "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%95%B0%E9%87%8F%E5%89%8D10%E7%9C%81%E4%BB%BD%E5%87%BA%E7%82%89&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7713918",
+              "category": "根据最新统计数据，2025年我国小学在校生数量前10省份出炉，广东以1077.36万人连续7年位居榜",
+              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/464d97a55bc005bfaee9138bfbfead5e",
               "trend": "new",
               "rank_change": null
             },
@@ -441,49 +441,49 @@
               "rank": 4,
               "title": "1.6万亿增量市场来了",
               "url": "https://www.baidu.com/s?wd=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7616857",
+              "hot_value": "7617206",
               "category": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其",
               "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/607c5087042a96cb7c8e79c598ae1185",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 5,
-              "title": "鸟成云被查",
-              "url": "https://www.baidu.com/s?wd=%E9%B8%9F%E6%88%90%E4%BA%91%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7520452",
-              "category": "青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/22f11407336fe4ede7302bea89d68130",
+              "title": "一通电话救下全村27条人命",
+              "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7523748",
+              "category": "",
+              "cover_img": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 6,
-              "title": "上2个月课发现体育老师是冬奥冠军",
-              "url": "https://www.baidu.com/s?wd=%E4%B8%8A2%E4%B8%AA%E6%9C%88%E8%AF%BE%E5%8F%91%E7%8E%B0%E4%BD%93%E8%82%B2%E8%80%81%E5%B8%88%E6%98%AF%E5%86%AC%E5%A5%A5%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7424666",
-              "category": "12月22日，东北师范大学一大学生发帖称，上了两个月体育课才发现亲切严谨的体育老师是冬奥“三金王”周",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/8ce29e8442aa8a9ff2aed5bd986bdfc6",
+              "title": "有些遗传病到50岁才会发作",
+              "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E9%81%97%E4%BC%A0%E7%97%85%E5%88%B050%E5%B2%81%E6%89%8D%E4%BC%9A%E5%8F%91%E4%BD%9C&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7427081",
+              "category": "迟发性遗传病出生即携带致病基因，却到成年甚至中年才发病，潜伏可达数十年，易被误当普通中老年退行性问题",
+              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/8355ccd642ef7fba0d7799e5fbffc64e",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 7,
-              "title": "《持械入宋》真要拍大电影了",
-              "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%8C%81%E6%A2%B0%E5%85%A5%E5%AE%8B%E3%80%8B%E7%9C%9F%E8%A6%81%E6%8B%8D%E5%A4%A7%E7%94%B5%E5%BD%B1%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7328136",
-              "category": "近日，AI短剧《持械入宋》导演透露计划将该IP搬上大银幕，最快明年暑期档上映。该短剧在今年下半年全网",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/9542f39e7e90e9e7b3d2cf7dcefcfded",
+              "title": "女子查出肺结节没在意两年后确诊肺癌",
+              "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9F%A5%E5%87%BA%E8%82%BA%E7%BB%93%E8%8A%82%E6%B2%A1%E5%9C%A8%E6%84%8F%E4%B8%A4%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7332857",
+              "category": "近日，厦门大学附属第一医院医生介绍，福建38岁林女士此前体检发现肺结节未在意，两年后确诊肺癌且已失去",
+              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/c52236f6fb33279dea6d64a6d35d136d",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 8,
-              "title": "外交部：对日方判决强烈不满",
-              "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%AF%B9%E6%97%A5%E6%96%B9%E5%88%A4%E5%86%B3%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1&sa=fyb_news&rsv_dl=fyb_news",
-              "hot_value": "7238404",
-              "category": "12月24日，日本东京地方法院对日本自卫队官员持刀侵闯中国驻日使馆案作出判决，判处凶犯18个月监禁，",
-              "cover_img": "https://fyb-2.cdn.bcebos.com/hotboard_image/157715ce7fcb32afdb71be8a24bf3da2",
+              "title": "林高远发文：接受自己不再年轻",
+              "url": "https://www.baidu.com/s?wd=%E6%9E%97%E9%AB%98%E8%BF%9C%E5%8F%91%E6%96%87%EF%BC%9A%E6%8E%A5%E5%8F%97%E8%87%AA%E5%B7%B1%E4%B8%8D%E5%86%8D%E5%B9%B4%E8%BD%BB&sa=fyb_news&rsv_dl=fyb_news",
+              "hot_value": "7232368",
+              "category": "",
+              "cover_img": "https://gips3.baidu.com/it/u=3903599154,3067537025&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f744_416",
               "trend": "new",
               "rank_change": null
             }
@@ -494,7 +494,7 @@
           "name": "B站热门",
           "icon": "📺",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:14",
           "status": "healthy",
           "item_count": 30,
           "items": [
@@ -502,79 +502,79 @@
               "rank": 1,
               "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
               "url": "https://www.bilibili.com/video/BV1cSUDzQEVo",
-              "hot_value": "39.9万播放",
+              "hot_value": "116.0万播放",
               "category": "UP: 特效小哥studio",
               "cover_img": "http://i0.hdslb.com/bfs/archive/280296e77d2fb5a457d39570051ca64e666fa6be.jpg",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 2,
-              "title": "《猫咪代码开源》",
-              "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
-              "hot_value": "151.9万播放",
-              "category": "UP: 龙馍馍",
-              "cover_img": "http://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg",
+              "title": "沈腾·斯内普与魁地奇比赛",
+              "url": "https://www.bilibili.com/video/BV1UnSxztE3B",
+              "hot_value": "41.9万播放",
+              "category": "UP: 岩罗Crv",
+              "cover_img": "http://i1.hdslb.com/bfs/archive/8bb64541042f1eddea0ce7282347514c5ef5ecbf.jpg",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 3,
-              "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-              "url": "https://www.bilibili.com/video/BV1cmUUzLEoY",
-              "hot_value": "93.3万播放",
-              "category": "UP: 小约翰可汗",
-              "cover_img": "http://i0.hdslb.com/bfs/archive/e6f6cc4ad620c68ad9d492a82cdb4baba5b68b14.jpg",
-              "trend": "down",
-              "rank_change": -2
+              "title": "2027春晚小品《心病》- 烂梗篇",
+              "url": "https://www.bilibili.com/video/BV1ZfSszkEgj",
+              "hot_value": "38.1万播放",
+              "category": "UP: 正橘级",
+              "cover_img": "http://i1.hdslb.com/bfs/archive/47325f1c7f0b92c7075af362bd09a4e63fdf0f6f.jpg",
+              "trend": "new",
+              "rank_change": null
             },
             {
               "rank": 4,
               "title": "【纪录片】人生一串 第四季 08 扬名立万",
               "url": "https://www.bilibili.com/video/BV1VEUUzNERo",
-              "hot_value": "64.2万播放",
+              "hot_value": "103.8万播放",
               "category": "UP: 哔哩哔哩纪录片",
               "cover_img": "http://i0.hdslb.com/bfs/archive/495b5be5bfc3a6279ec7b418068aa8e165080ef7.png",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 5,
-              "title": "【特效向】新宿·终鸡之战",
-              "url": "https://www.bilibili.com/video/BV1pQUCzTEoU",
-              "hot_value": "39.4万播放",
-              "category": "UP: 豪言の经理",
-              "cover_img": "http://i2.hdslb.com/bfs/archive/ce198798cb22002abcc2c3656be246493537143b.jpg",
+              "title": "《猫咪代码开源》",
+              "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU",
+              "hot_value": "300.9万播放",
+              "category": "UP: 龙馍馍",
+              "cover_img": "http://i1.hdslb.com/bfs/archive/2970298c2d2c726003a9ea7526267f1ce4994a19.jpg",
+              "trend": "down",
+              "rank_change": -3
+            },
+            {
+              "rank": 6,
+              "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
+              "url": "https://www.bilibili.com/video/BV1ypUSznEju",
+              "hot_value": "179.2万播放",
+              "category": "UP: 未知的坐标",
+              "cover_img": "http://i0.hdslb.com/bfs/archive/1761de97d93be427ff1eaa013a99fce7399ac4d3.jpg",
               "trend": "new",
               "rank_change": null
             },
             {
-              "rank": 6,
-              "title": "2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信",
-              "url": "https://www.bilibili.com/video/BV11XUezyEjh",
-              "hot_value": "329.5万播放",
-              "category": "UP: 哔哩哔哩晚会",
-              "cover_img": "http://i0.hdslb.com/bfs/archive/ef5dd3abd3fb845498c92c4a1dd49dae3f946265.jpg",
-              "trend": "up",
-              "rank_change": 18
-            },
-            {
               "rank": 7,
-              "title": "鬼灭之刃·无限城篇 实弥VS黑死眸（3）",
-              "url": "https://www.bilibili.com/video/BV1b2U1zEEWL",
-              "hot_value": "82.5万播放",
-              "category": "UP: 我就是白给ovo",
-              "cover_img": "http://i0.hdslb.com/bfs/archive/196072c1ee99e82bef42aa489b77b5c6c265c8de.jpg",
-              "trend": "up",
-              "rank_change": 9
+              "title": "这个技艺不能失手，会它的只剩一个70岁老人",
+              "url": "https://www.bilibili.com/video/BV1uiSszbEDo",
+              "hot_value": "54.7万播放",
+              "category": "UP: 江寻千",
+              "cover_img": "http://i2.hdslb.com/bfs/archive/bb60a5b7e80e6e6d2c45ca9bbba24be6712a8a0f.jpg",
+              "trend": "new",
+              "rank_change": null
             },
             {
               "rank": 8,
-              "title": "「白首共此约」PV公开——今缔良缘，两情不移。",
-              "url": "https://www.bilibili.com/video/BV1pTUDzHE55",
-              "hot_value": "60.3万播放",
-              "category": "UP: 恋与深空",
-              "cover_img": "http://i1.hdslb.com/bfs/archive/68af1416ce39927ac32921c56c518b218148b6e4.jpg",
+              "title": "中国新能源车这么强了，为啥自己的汽车运动还没火起来?【阿Test正经比比】",
+              "url": "https://www.bilibili.com/video/BV1X1USzvEYH",
+              "hot_value": "56.7万播放",
+              "category": "UP: 阿Test正经比比",
+              "cover_img": "http://i1.hdslb.com/bfs/archive/e512b9ff592549a0003b3a0970e8741e80f881c0.jpg",
               "trend": "new",
               "rank_change": null
             }
@@ -585,15 +585,15 @@
           "name": "抖音热榜",
           "icon": "🎵",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:55",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "今晚24时油价将下调",
-              "url": "https://www.douyin.com/hot/2831190",
-              "hot_value": "1149.1万",
+              "title": "人民日报：“经济寒冬论”是流感病毒",
+              "url": "https://www.douyin.com/hot/2832258",
+              "hot_value": "1120.8万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -601,29 +601,29 @@
             },
             {
               "rank": 2,
-              "title": "俄乌节日停火正式启动",
-              "url": "https://www.douyin.com/hot/2830678",
-              "hot_value": "1138.8万",
-              "category": "",
-              "cover_img": "",
-              "trend": "up",
-              "rank_change": 2
-            },
-            {
-              "rank": 3,
-              "title": "2026年这些纪录被刷新",
-              "url": "https://www.douyin.com/hot/2831726",
-              "hot_value": "1124.6万",
+              "title": "北民大四学生回应高速救火",
+              "url": "https://www.douyin.com/hot/2832662",
+              "hot_value": "1119.2万",
               "category": "",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
+              "rank": 3,
+              "title": "2026年这些纪录被刷新",
+              "url": "https://www.douyin.com/hot/2831726",
+              "hot_value": "1114.4万",
+              "category": "",
+              "cover_img": "",
+              "trend": "same",
+              "rank_change": 0
+            },
+            {
               "rank": 4,
-              "title": "杜兰特率火箭大胜76人",
-              "url": "https://www.douyin.com/hot/2831072",
-              "hot_value": "1106.1万",
+              "title": "俄乌节日停火正式启动",
+              "url": "https://www.douyin.com/hot/2830678",
+              "hot_value": "1113.1万",
               "category": "",
               "cover_img": "",
               "trend": "down",
@@ -631,9 +631,9 @@
             },
             {
               "rank": 5,
-              "title": "一颗赤子心去看更大的世界",
-              "url": "https://www.douyin.com/hot/2832010",
-              "hot_value": "1044.9万",
+              "title": "浙BA苍南81:77再胜宁波晋级",
+              "url": "https://www.douyin.com/hot/2832300",
+              "hot_value": "1054.5万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -641,9 +641,9 @@
             },
             {
               "rank": 6,
-              "title": "新加坡巴士连撞45车 司机被击毙",
-              "url": "https://www.douyin.com/hot/2831110",
-              "hot_value": "1041.5万",
+              "title": "喜欢的从来不是穿搭而是感觉",
+              "url": "https://www.douyin.com/hot/2831623",
+              "hot_value": "1047.1万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -651,23 +651,23 @@
             },
             {
               "rank": 7,
-              "title": "吕德华又来帮天蚕土豆王者冲分",
-              "url": "https://www.douyin.com/hot/2832404",
-              "hot_value": "930.6万",
+              "title": "羽绒服怎么穿得体面又保暖",
+              "url": "https://www.douyin.com/hot/2828384",
+              "hot_value": "936.7万",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 1
             },
             {
               "rank": 8,
-              "title": "羽绒服怎么穿得体面又保暖",
-              "url": "https://www.douyin.com/hot/2828384",
-              "hot_value": "920.0万",
+              "title": "让AI给你写一封信",
+              "url": "https://www.douyin.com/hot/2832226",
+              "hot_value": "926.8万",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 4
             }
           ]
         },
@@ -676,15 +676,15 @@
           "name": "今日头条",
           "icon": "📰",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "长津湖战役远比电影更刺骨",
-              "url": "https://www.toutiao.com/trending/7722349021150445594/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%229%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722349021150445594%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%BF%9C%E6%AF%94%E7%94%B5%E5%BD%B1%E6%9B%B4%E5%88%BA%E9%AA%A8%22%7D&rank=&style_id=40132&topic_id=7722349021150445594",
-              "hot_value": "1468.2万",
+              "title": "1.5厘米肺结节2年后确诊肺癌",
+              "url": "https://www.toutiao.com/trending/7722755426093121586/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722755426093121586%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%221.5%E5%8E%98%E7%B1%B3%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C%22%7D&rank=&style_id=40132&topic_id=7722755426093121586",
+              "hot_value": "1785.0万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -692,9 +692,9 @@
             },
             {
               "rank": 2,
-              "title": "今晚调油价 系年内第8次下降",
-              "url": "https://www.toutiao.com/trending/7722761928359022122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722761928359022122%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%8A%E6%99%9A%E8%B0%83%E6%B2%B9%E4%BB%B7+%E7%B3%BB%E5%B9%B4%E5%86%85%E7%AC%AC8%E6%AC%A1%E4%B8%8B%E9%99%8D%22%7D&rank=&style_id=40132&topic_id=7722761928359022122",
-              "hot_value": "1328.5万",
+              "title": "特朗普对华芯片管控态度为何生变",
+              "url": "https://www.toutiao.com/trending/7722865940982926911/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722865940982926911%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E7%AE%A1%E6%8E%A7%E6%80%81%E5%BA%A6%E4%B8%BA%E4%BD%95%E7%94%9F%E5%8F%98%22%7D&rank=&style_id=40132&topic_id=7722865940982926911",
+              "hot_value": "1615.1万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -703,18 +703,18 @@
             {
               "rank": 3,
               "title": "2027年度载人航天飞行任务清单来了",
-              "url": "https://www.toutiao.com/trending/7722353780305690643/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722353780305690643%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%BA%A6%E8%BD%BD%E4%BA%BA%E8%88%AA%E5%A4%A9%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E6%B8%85%E5%8D%95%E6%9D%A5%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7722353780305690643",
-              "hot_value": "1202.1万",
+              "url": "https://www.toutiao.com/trending/7722353780305690643/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722353780305690643%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%BA%A6%E8%BD%BD%E4%BA%BA%E8%88%AA%E5%A4%A9%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E6%B8%85%E5%8D%95%E6%9D%A5%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7722353780305690643",
+              "hot_value": "1461.4万",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 4,
-              "title": "官方成立工作组进驻娃哈哈下沙基地",
-              "url": "https://www.toutiao.com/trending/7722817707275456051/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722817707275456051%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AE%98%E6%96%B9%E6%88%90%E7%AB%8B%E5%B7%A5%E4%BD%9C%E7%BB%84%E8%BF%9B%E9%A9%BB%E5%A8%83%E5%93%88%E5%93%88%E4%B8%8B%E6%B2%99%E5%9F%BA%E5%9C%B0%22%7D&rank=&style_id=40132&topic_id=7722817707275456051",
-              "hot_value": "1087.7万",
+              "title": "国防部发布纪念长津湖战役胜利海报",
+              "url": "https://www.toutiao.com/trending/7722825088177537563/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722825088177537563%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E9%98%B2%E9%83%A8%E5%8F%91%E5%B8%83%E7%BA%AA%E5%BF%B5%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A9%E6%B5%B7%E6%8A%A5%22%7D&rank=&style_id=40132&topic_id=7722825088177537563",
+              "hot_value": "1322.3万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -722,9 +722,9 @@
             },
             {
               "rank": 5,
-              "title": "青海副部鸟成云被查",
-              "url": "https://www.toutiao.com/trending/7722807864163090474/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722807864163090474%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%9D%92%E6%B5%B7%E5%89%AF%E9%83%A8%E9%B8%9F%E6%88%90%E4%BA%91%E8%A2%AB%E6%9F%A5%22%7D&rank=&style_id=40132&topic_id=7722807864163090474",
-              "hot_value": "984.2万",
+              "title": "邵永灵：中国对美反制牌远不止稀土",
+              "url": "https://www.toutiao.com/trending/7722869853081570835/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722869853081570835%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%AF%B9%E7%BE%8E%E5%8F%8D%E5%88%B6%E7%89%8C%E8%BF%9C%E4%B8%8D%E6%AD%A2%E7%A8%80%E5%9C%9F%22%7D&rank=&style_id=40132&topic_id=7722869853081570835",
+              "hot_value": "1196.5万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -732,9 +732,9 @@
             },
             {
               "rank": 6,
-              "title": "125名志愿军战斗姿势冻死在阵地",
-              "url": "https://www.toutiao.com/trending/7722512077776011786/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722512077776011786%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22125%E5%90%8D%E5%BF%97%E6%84%BF%E5%86%9B%E6%88%98%E6%96%97%E5%A7%BF%E5%8A%BF%E5%86%BB%E6%AD%BB%E5%9C%A8%E9%98%B5%E5%9C%B0%22%7D&rank=&style_id=40132&topic_id=7722512077776011786",
-              "hot_value": "890.5万",
+              "title": "明年养老金会怎么涨",
+              "url": "https://www.toutiao.com/trending/7722874245935533595/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722874245935533595%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%8E%E5%B9%B4%E5%85%BB%E8%80%81%E9%87%91%E4%BC%9A%E6%80%8E%E4%B9%88%E6%B6%A8%22%7D&rank=&style_id=40132&topic_id=7722874245935533595",
+              "hot_value": "1082.6万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -742,9 +742,9 @@
             },
             {
               "rank": 7,
-              "title": "4名大学生高速教科书式救火",
-              "url": "https://www.toutiao.com/trending/7722781984862519858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722781984862519858%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%224%E5%90%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E9%AB%98%E9%80%9F%E6%95%99%E7%A7%91%E4%B9%A6%E5%BC%8F%E6%95%91%E7%81%AB%22%7D&rank=&style_id=40132&topic_id=7722781984862519858",
-              "hot_value": "805.8万",
+              "title": "俄方回应泽连斯基延长停火时间表态",
+              "url": "https://www.toutiao.com/trending/7721945485321207844/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%223%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721945485321207844%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E6%96%B9%E5%9B%9E%E5%BA%94%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%BB%B6%E9%95%BF%E5%81%9C%E7%81%AB%E6%97%B6%E9%97%B4%E8%A1%A8%E6%80%81%22%7D&rank=&style_id=40132&topic_id=7721945485321207844",
+              "hot_value": "979.6万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -752,9 +752,9 @@
             },
             {
               "rank": 8,
-              "title": "羊肉价格接下来还会涨吗",
-              "url": "https://www.toutiao.com/trending/7722802243400896050/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722802243400896050%22%2C%22hot_board_impr_id%22%3A%222026122420155475D39B2ABA9117760218%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8A%E8%82%89%E4%BB%B7%E6%A0%BC%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%BC%9A%E6%B6%A8%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7722802243400896050",
-              "hot_value": "729.1万",
+              "title": "漠河-41℃是什么感觉",
+              "url": "https://www.toutiao.com/trending/7722742793383395890/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722742793383395890%22%2C%22hot_board_impr_id%22%3A%2220261225013614FDB644D4C0864D80D083%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%BC%A0%E6%B2%B3-41%E2%84%83%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%9F%E8%A7%89%22%7D&rank=&style_id=40132&topic_id=7722742793383395890",
+              "hot_value": "886.4万",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -767,76 +767,76 @@
           "name": "澎湃热榜",
           "icon": "📰",
           "group": "domestic",
-          "updated_at": "2026-12-24T12:15:55",
+          "updated_at": "2026-12-24T17:36:16",
           "status": "unknown",
           "item_count": 20,
           "items": [
             {
               "rank": 1,
-              "title": "暖衣暗雷：卖爆的发热马甲，安全检测跟上了吗？",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34753985",
-              "hot_value": "1132 赞",
-              "category": "财晓得",
+              "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
+              "hot_value": "1075 赞",
+              "category": "澎湃防务",
+              "cover_img": "",
+              "trend": "new",
+              "rank_change": null
+            },
+            {
+              "rank": 2,
+              "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
+              "hot_value": "401 赞",
+              "category": "直击现场",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 2
+            },
+            {
+              "rank": 3,
+              "title": "青海省人大常委会原副主任鸟成云被查，长期在青海工作",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
+              "hot_value": "323 赞",
+              "category": "打虎记",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 8
+            },
+            {
+              "rank": 4,
+              "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34774596",
+              "hot_value": "285 赞",
+              "category": "全球速报",
               "cover_img": "",
               "trend": "up",
               "rank_change": 1
             },
             {
-              "rank": 2,
-              "title": "上海出租汽车新政落地后，享道、滴滴、高德回应运力保障",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34771539",
-              "hot_value": "149 赞",
-              "category": "浦江头条",
-              "cover_img": "",
-              "trend": "up",
-              "rank_change": 4
-            },
-            {
-              "rank": 3,
-              "title": "旁白｜黄金造假滋生出黑产链条，该如何盯防",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34769870",
-              "hot_value": "253 赞",
-              "category": "澎湃质量观",
-              "cover_img": "",
-              "trend": "up",
-              "rank_change": 4
-            },
-            {
-              "rank": 4,
-              "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34774249",
-              "hot_value": "365 赞",
-              "category": "直击现场",
-              "cover_img": "",
-              "trend": "up",
-              "rank_change": 9
-            },
-            {
               "rank": 5,
-              "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34774596",
-              "hot_value": "276 赞",
-              "category": "全球速报",
+              "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34775262",
+              "hot_value": "335 赞",
+              "category": "澎湃评论",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 1
             },
             {
               "rank": 6,
-              "title": "马上评｜冬天穿短袖工装，魏家凉皮别对员工太“凉”",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34775262",
-              "hot_value": "316 赞",
+              "title": "马上评｜“李乃文在暗示谁”不该是个问题",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34776763",
+              "hot_value": "359 赞",
               "category": "澎湃评论",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 1
             },
             {
               "rank": 7,
-              "title": "马上评｜“李乃文在暗示谁”不该是个问题",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34776763",
-              "hot_value": "310 赞",
-              "category": "澎湃评论",
+              "title": "一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34778310",
+              "hot_value": "1024 赞",
+              "category": "直击现场",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
@@ -848,8 +848,8 @@
               "hot_value": "314 赞",
               "category": "财经上下游",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 7
+              "trend": "same",
+              "rank_change": 0
             }
           ]
         }
@@ -864,7 +864,7 @@
           "name": "HackerNews",
           "icon": "🟠",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
@@ -872,81 +872,81 @@
               "rank": 1,
               "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
               "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-              "hot_value": "93 points",
-              "category": "67 comments",
+              "hot_value": "761 points",
+              "category": "462 comments",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 2,
-              "title": "Judge Bans Meta Glasses Effective Immediately",
-              "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-              "hot_value": "41 points",
-              "category": "7 comments",
+              "title": "The Hackintosh Is Back",
+              "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+              "hot_value": "161 points",
+              "category": "70 comments",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 3,
-              "title": "Meta Glasses Banned in the Netherlands",
-              "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-              "hot_value": "33 points",
-              "category": "2 comments",
+              "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+              "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+              "hot_value": "303 points",
+              "category": "821 comments",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 7
             },
             {
               "rank": 4,
               "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
               "url": "https://www.fermionresearch.com/research/neutrino-2/",
-              "hot_value": "431 points",
-              "category": "200 comments",
+              "hot_value": "611 points",
+              "category": "287 comments",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 5,
-              "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-              "url": "https://mackgrenfell.com/berlin-wall",
-              "hot_value": "31 points",
-              "category": "16 comments",
+              "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+              "url": "https://news.ycombinator.com/item?id=51039208",
+              "hot_value": "71 points",
+              "category": "73 comments",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 6,
-              "title": "Samsung moves SmartThings API access behind paywall",
-              "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-              "hot_value": "90 points",
-              "category": "26 comments",
+              "title": "Loyal Puli 1.5",
+              "url": "https://loyal.ai/puli1.5",
+              "hot_value": "122 points",
+              "category": "34 comments",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
             },
             {
               "rank": 7,
-              "title": "Shellvetica",
-              "url": "https://eieio.games/shellvetica/",
-              "hot_value": "1174 points",
-              "category": "155 comments",
-              "cover_img": "",
-              "trend": "down",
-              "rank_change": -4
-            },
-            {
-              "rank": 8,
-              "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-              "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-              "hot_value": "37 points",
-              "category": "25 comments",
+              "title": "Tell HN: Merry Christmas",
+              "url": "https://news.ycombinator.com/item?id=51039205",
+              "hot_value": "252 points",
+              "category": "60 comments",
               "cover_img": "",
               "trend": "new",
               "rank_change": null
+            },
+            {
+              "rank": 8,
+              "title": "Shellvetica",
+              "url": "https://eieio.games/shellvetica/",
+              "hot_value": "1259 points",
+              "category": "161 comments",
+              "cover_img": "",
+              "trend": "down",
+              "rank_change": -1
             }
           ]
         },
@@ -955,7 +955,7 @@
           "name": "GitHub Trending",
           "icon": "🐙",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
@@ -963,7 +963,7 @@
               "rank": 1,
               "title": "the-shop/mitnc",
               "url": "https://github.com/the-shop/mitnc",
-              "hot_value": "⭐ 23,854",
+              "hot_value": "⭐ 24,003",
               "category": "Unknown · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive te",
               "cover_img": "",
               "trend": "same",
@@ -973,7 +973,7 @@
               "rank": 2,
               "title": "21ar/open-ui",
               "url": "https://github.com/21ar/open-ui",
-              "hot_value": "⭐ 3,976",
+              "hot_value": "⭐ 4,104",
               "category": "Python · A curated collection of real-world UI interactions, motion p",
               "cover_img": "",
               "trend": "same",
@@ -983,7 +983,7 @@
               "rank": 3,
               "title": "Bndrwe/bob",
               "url": "https://github.com/Bndrwe/bob",
-              "hot_value": "⭐ 3,700",
+              "hot_value": "⭐ 3,787",
               "category": "Python · A 3D modeling, lighting and rendering engine for AI agents. ",
               "cover_img": "",
               "trend": "same",
@@ -991,50 +991,50 @@
             },
             {
               "rank": 4,
-              "title": "Taichu-AI/ZDTaichu5.1-4B",
-              "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-              "hot_value": "⭐ 2,519",
-              "category": "Python · ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical W",
+              "title": "PycKamil/skyfall",
+              "url": "https://github.com/PycKamil/skyfall",
+              "hot_value": "⭐ 2,536",
+              "category": "Swift · A local-first macOS computer-use agent powered by Gemma and ",
               "cover_img": "",
               "trend": "up",
-              "rank_change": 9
+              "rank_change": 1
             },
             {
               "rank": 5,
-              "title": "PycKamil/skyfall",
-              "url": "https://github.com/PycKamil/skyfall",
-              "hot_value": "⭐ 2,395",
-              "category": "Swift · A local-first macOS computer-use agent powered by Gemma and ",
-              "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
-            },
-            {
-              "rank": 6,
-              "title": "khanhduytran0/3uFPSync",
-              "url": "https://github.com/khanhduytran0/3uFPSync",
-              "hot_value": "⭐ 2,129",
-              "category": "Python · Standalone script to install 3uTools' FairPlay creds to devi",
-              "cover_img": "",
-              "trend": "down",
-              "rank_change": -2
-            },
-            {
-              "rank": 7,
-              "title": "Sudhendra/pretrain-index",
-              "url": "https://github.com/Sudhendra/pretrain-index",
-              "hot_value": "⭐ 1,788",
-              "category": "TypeScript · Markdown-first pre-training knowledge base & lite-graph: 354",
+              "title": "Taichu-AI/ZDTaichu5.1-4B",
+              "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+              "hot_value": "⭐ 2,523",
+              "category": "Python · ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical W",
               "cover_img": "",
               "trend": "down",
               "rank_change": -1
             },
             {
+              "rank": 6,
+              "title": "khanhduytran0/3uFPSync",
+              "url": "https://github.com/khanhduytran0/3uFPSync",
+              "hot_value": "⭐ 2,142",
+              "category": "Python · Standalone script to install 3uTools' FairPlay creds to devi",
+              "cover_img": "",
+              "trend": "same",
+              "rank_change": 0
+            },
+            {
+              "rank": 7,
+              "title": "cvhris144/uncensored-ai-photo-video-generators",
+              "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+              "hot_value": "⭐ 1,807",
+              "category": "Unknown · Completely uncensored AI image & video generator for adults ",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 3
+            },
+            {
               "rank": 8,
-              "title": "RitOnchain/opentick",
-              "url": "https://github.com/RitOnchain/opentick",
-              "hot_value": "⭐ 1,501",
-              "category": "HTML · Open-source TradingView alternative in one native binary, wr",
+              "title": "Sudhendra/pretrain-index",
+              "url": "https://github.com/Sudhendra/pretrain-index",
+              "hot_value": "⭐ 1,794",
+              "category": "TypeScript · Markdown-first pre-training knowledge base & lite-graph: 354",
               "cover_img": "",
               "trend": "down",
               "rank_change": -1
@@ -1046,7 +1046,7 @@
           "name": "V2EX",
           "icon": "💬",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:53",
+          "updated_at": "2026-12-24T17:36:14",
           "status": "healthy",
           "item_count": 10,
           "items": [
@@ -1054,71 +1054,71 @@
               "rank": 1,
               "title": "纠结啊，到底该买油车还是电车？",
               "url": "https://www.v2ex.com/t/1267195",
-              "hot_value": "135 回复",
+              "hot_value": "148 回复",
               "category": "问与答",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 2,
               "title": "为啥今年的平安夜和圣诞的氛围没有前些年浓了？",
               "url": "https://www.v2ex.com/t/1267226",
-              "hot_value": "112 回复",
+              "hot_value": "135 回复",
               "category": "问与答",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 3,
               "title": "每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱",
               "url": "https://www.v2ex.com/t/1267133",
-              "hot_value": "99 回复",
+              "hot_value": "103 回复",
               "category": "生活",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 1
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 4,
               "title": "6.3Astra 你们都用哪个推理档位？",
               "url": "https://www.v2ex.com/t/1267137",
-              "hot_value": "94 回复",
+              "hot_value": "102 回复",
               "category": "OpenAI",
               "cover_img": "",
-              "trend": "down",
-              "rank_change": -1
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 5,
               "title": "还是想不通中国企业为什么要开源大模型？",
               "url": "https://www.v2ex.com/t/1267256",
-              "hot_value": "76 回复",
+              "hot_value": "90 回复",
               "category": "问与答",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 6,
-              "title": "2026 年要结束了，大家今年买到最值的东西是什么？",
-              "url": "https://www.v2ex.com/t/1267197",
-              "hot_value": "75 回复",
-              "category": "问与答",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 7,
               "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
               "url": "https://www.v2ex.com/t/1267144",
-              "hot_value": "74 回复",
+              "hot_value": "85 回复",
               "category": "OpenAI",
               "cover_img": "",
               "trend": "up",
               "rank_change": 1
+            },
+            {
+              "rank": 7,
+              "title": "2026 年要结束了，大家今年买到最值的东西是什么？",
+              "url": "https://www.v2ex.com/t/1267197",
+              "hot_value": "82 回复",
+              "category": "问与答",
+              "cover_img": "",
+              "trend": "down",
+              "rank_change": -1
             },
             {
               "rank": 8,
@@ -1127,8 +1127,8 @@
               "hot_value": "74 回复",
               "category": "问与答",
               "cover_img": "",
-              "trend": "down",
-              "rank_change": -1
+              "trend": "same",
+              "rank_change": 0
             }
           ]
         },
@@ -1137,7 +1137,7 @@
           "name": "36氪热榜",
           "icon": "💹",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:59",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
@@ -1145,81 +1145,81 @@
               "rank": 1,
               "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
               "url": "https://36kr.com/p/4125472531452417",
-              "hot_value": "3.4万",
+              "hot_value": "3.7万",
               "category": "",
               "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_03af8cbc381e4ccfb4dea92a49e5c61e@000000_oswg37760oswg899oswg383_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
-              "trend": "up",
-              "rank_change": 2
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 2,
               "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
               "url": "https://36kr.com/p/4125417409696264",
-              "hot_value": "1.8万",
+              "hot_value": "2.3万",
               "category": "",
               "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_09dac5f14591493f9a3ca3d084e1c0eb@000000@ai_oswg208524oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-              "trend": "up",
-              "rank_change": 4
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 3,
-              "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-              "url": "https://36kr.com/p/4125494039695877",
-              "hot_value": "1.7万",
+              "title": "都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相",
+              "url": "https://36kr.com/p/4096239798174213",
+              "hot_value": "2.1万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_d926b67e45f142d497a0698fe20fb59e@000000@ai_oswg399395oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "cover_img": "https://img.36krcdn.com/hsossms/20261203/v2_ee62806940244d418ced8172e951b70e@1694@ai_oswg808011oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
               "trend": "up",
-              "rank_change": 5
+              "rank_change": 3
             },
             {
               "rank": 4,
-              "title": "我玩了一周的「红果游戏」，有点停不下来了",
-              "url": "https://36kr.com/p/4125599908106755",
-              "hot_value": "1.5万",
+              "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+              "url": "https://36kr.com/p/4125494039695877",
+              "hot_value": "1.9万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_c50e2742e78d4a30a41af2d2c42db413@000000@ai_oswg341496oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-              "trend": "up",
-              "rank_change": 15
+              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_d926b67e45f142d497a0698fe20fb59e@000000@ai_oswg399395oswg2048oswg1152_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "trend": "down",
+              "rank_change": -1
             },
             {
               "rank": 5,
-              "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
-              "url": "https://36kr.com/p/4125655567159817",
-              "hot_value": "1.4万",
+              "title": "我玩了一周的「红果游戏」，有点停不下来了",
+              "url": "https://36kr.com/p/4125599908106755",
+              "hot_value": "1.6万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_9af1612159964c99be7c9066d6b59935@1743780481@ai_oswg917941oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-              "trend": "new",
-              "rank_change": null
+              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_c50e2742e78d4a30a41af2d2c42db413@000000@ai_oswg341496oswg1248oswg1872_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "trend": "down",
+              "rank_change": -1
             },
             {
               "rank": 6,
-              "title": "都在押注2027年“智能爆炸”？五个反证揭开AI研发加速的真相",
-              "url": "https://36kr.com/p/4096239798174213",
-              "hot_value": "1.4万",
+              "title": "OpenAI再曝GPT-Ada恐怖实力，代码模拟世界，比AI视频更震撼",
+              "url": "https://36kr.com/p/4125655567159817",
+              "hot_value": "1.5万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261203/v2_ee62806940244d418ced8172e951b70e@1694@ai_oswg808011oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-              "trend": "new",
-              "rank_change": null
+              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_9af1612159964c99be7c9066d6b59935@1743780481@ai_oswg917941oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "trend": "down",
+              "rank_change": -1
             },
             {
               "rank": 7,
-              "title": "消失的500万单外卖",
-              "url": "https://36kr.com/p/4125553061204745",
-              "hot_value": "1.1万",
+              "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
+              "url": "https://36kr.com/p/4125738043707908",
+              "hot_value": "1.3万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_9ed7674b85514fac9681b172a86b623e@000000@ai_oswg174746oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_1d11e63febfa491ca39e8add34e33fe9@000000@ai_oswg430531oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
               "trend": "up",
-              "rank_change": 5
+              "rank_change": 1
             },
             {
               "rank": 8,
-              "title": "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应",
-              "url": "https://36kr.com/p/4125738043707908",
-              "hot_value": "1.1万",
+              "title": "消失的500万单外卖",
+              "url": "https://36kr.com/p/4125553061204745",
+              "hot_value": "1.2万",
               "category": "",
-              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_1d11e63febfa491ca39e8add34e33fe9@000000@ai_oswg430531oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-              "trend": "new",
-              "rank_change": null
+              "cover_img": "https://img.36krcdn.com/hsossms/20261224/v2_9ed7674b85514fac9681b172a86b623e@000000@ai_oswg174746oswg1872oswg1248_img_000~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+              "trend": "down",
+              "rank_change": -1
             }
           ]
         },
@@ -1228,89 +1228,89 @@
           "name": "Product Hunt",
           "icon": "🚀",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:54",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 30,
           "items": [
             {
               "rank": 1,
-              "title": "Fastdive",
-              "url": "https://www.producthunt.com/products/fastdive",
-              "hot_value": "",
-              "category": "应用、AI、快速工具",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 2,
-              "title": "Roblox Build",
-              "url": "https://www.producthunt.com/products/roblox",
-              "hot_value": "",
-              "category": "构建、应用、AI工具",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 3,
-              "title": "n8n Werk",
-              "url": "https://www.producthunt.com/products/n8n-io",
-              "hot_value": "",
-              "category": "应用、机器人、AI工具",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 4,
-              "title": "Stream My Drone",
-              "url": "https://www.producthunt.com/products/dji-live-bridge",
-              "hot_value": "",
-              "category": "应用、AI工具",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 5,
-              "title": "Flights by The Weather Channel",
-              "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-              "hot_value": "",
-              "category": "应用、AI工具",
-              "cover_img": "",
-              "trend": "new",
-              "rank_change": null
-            },
-            {
-              "rank": 6,
               "title": "Clips Collect",
               "url": "https://www.producthunt.com/products/clips-collect",
               "hot_value": "",
               "category": "应用、AI工具",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 5
+            },
+            {
+              "rank": 2,
+              "title": "Stream My Drone",
+              "url": "https://www.producthunt.com/products/dji-live-bridge",
+              "hot_value": "",
+              "category": "应用、AI工具",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 2
+            },
+            {
+              "rank": 3,
+              "title": "Roblox Build",
+              "url": "https://www.producthunt.com/products/roblox",
+              "hot_value": "",
+              "category": "构建、应用、AI工具",
+              "cover_img": "",
+              "trend": "down",
+              "rank_change": -1
+            },
+            {
+              "rank": 4,
+              "title": "OpenSurgery",
+              "url": "https://www.producthunt.com/products/opensurgery",
+              "hot_value": "",
+              "category": "应用、AI工具",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 7
+            },
+            {
+              "rank": 5,
+              "title": "21st",
+              "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+              "hot_value": "",
+              "category": "教学、应用、AI工具",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 8
+            },
+            {
+              "rank": 6,
+              "title": "PlainReq",
+              "url": "https://www.producthunt.com/products/plainreq",
+              "hot_value": "",
+              "category": "应用、AI工具",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 3
             },
             {
               "rank": 7,
-              "title": "Prismfold",
-              "url": "https://www.producthunt.com/products/prismfold",
+              "title": "Fastdive",
+              "url": "https://www.producthunt.com/products/fastdive",
               "hot_value": "",
-              "category": "应用、AI工具",
+              "category": "应用、AI、快速工具",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "down",
+              "rank_change": -6
             },
             {
               "rank": 8,
-              "title": "Railway Express",
-              "url": "https://www.producthunt.com/products/railway-2",
+              "title": "Skylight",
+              "url": "https://www.producthunt.com/products/skylight-5",
               "hot_value": "",
-              "category": "应用、AI工具",
+              "category": "应用、AI、开源工具",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 6
             }
           ]
         },
@@ -1319,89 +1319,89 @@
           "name": "少数派",
           "icon": "📱",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:59",
+          "updated_at": "2026-12-24T17:36:17",
           "status": "healthy",
           "item_count": 20,
           "items": [
             {
               "rank": 1,
+              "title": "派评 | 近期值得关注的 App",
+              "url": "https://sspai.com/post/121178",
+              "hot_value": "♥ 26",
+              "category": "少数派编辑部",
+              "cover_img": "",
+              "trend": "up",
+              "rank_change": 18
+            },
+            {
+              "rank": 2,
+              "title": "一起盘算盘算，2026 到底哪家盘划算？",
+              "url": "https://sspai.com/post/121117",
+              "hot_value": "♥ 38",
+              "category": "大大大K",
+              "cover_img": "",
+              "trend": "new",
+              "rank_change": null
+            },
+            {
+              "rank": 3,
+              "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+              "url": "https://sspai.com/post/120733",
+              "hot_value": "♥ 61",
+              "category": "manman",
+              "cover_img": "",
+              "trend": "new",
+              "rank_change": null
+            },
+            {
+              "rank": 4,
               "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
               "url": "https://sspai.com/post/121048",
               "hot_value": "♥ 15",
               "category": "少数派编辑部",
               "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
+              "trend": "down",
+              "rank_change": -3
             },
             {
-              "rank": 2,
+              "rank": 5,
               "title": "本周看什么 | 最近值得一看的 9 部作品",
               "url": "https://sspai.com/post/120995",
               "hot_value": "♥ 17",
               "category": "少数派编辑部",
               "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
+              "trend": "down",
+              "rank_change": -3
             },
             {
-              "rank": 3,
+              "rank": 6,
               "title": "11月音乐精选：听这6张专辑，开启新的缘分",
               "url": "https://sspai.com/post/120946",
               "hot_value": "♥ 23",
               "category": "麻乐",
               "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
+              "trend": "down",
+              "rank_change": -3
             },
             {
-              "rank": 4,
+              "rank": 7,
               "title": "趁着年底，我们把几款复古周边做成了盲盒",
               "url": "https://sspai.com/post/120850",
               "hot_value": "♥ 18",
               "category": "什么陈",
               "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
+              "trend": "down",
+              "rank_change": -3
             },
             {
-              "rank": 5,
+              "rank": 8,
               "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
               "url": "https://sspai.com/post/120727",
               "hot_value": "♥ 10",
               "category": "Matrix机器人",
               "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
-            },
-            {
-              "rank": 6,
-              "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-              "url": "https://sspai.com/post/120587",
-              "hot_value": "♥ 34",
-              "category": "Vanilla",
-              "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
-            },
-            {
-              "rank": 7,
-              "title": "这个跨年夜，来贵阳和科技一起过节",
-              "url": "https://sspai.com/post/120730",
-              "hot_value": "♥ 17",
-              "category": "听歌的水獭",
-              "cover_img": "",
-              "trend": "same",
-              "rank_change": 0
-            },
-            {
-              "rank": 8,
-              "title": "派评 | 近期值得关注的 App",
-              "url": "https://sspai.com/post/120675",
-              "hot_value": "♥ 19",
-              "category": "少数派编辑部",
-              "cover_img": "",
-              "trend": "up",
-              "rank_change": 11
+              "trend": "down",
+              "rank_change": -3
             }
           ]
         },
@@ -1410,7 +1410,7 @@
           "name": "掘金热门",
           "icon": "💎",
           "group": "tech",
-          "updated_at": "2026-12-24T12:15:56",
+          "updated_at": "2026-12-24T17:36:16",
           "status": "healthy",
           "item_count": 20,
           "items": [
@@ -1418,7 +1418,7 @@
               "rank": 1,
               "title": "2026俊劫年总：跳槽、买房、养孩子、转全栈",
               "url": "https://juejin.cn/post/7721649524662304831",
-              "hot_value": "51 赞 · 2674 阅读",
+              "hot_value": "51 赞 · 2722 阅读",
               "category": "",
               "cover_img": "",
               "trend": "same",
@@ -1428,37 +1428,37 @@
               "rank": 2,
               "title": "2026年 AI Coding最佳实践 ",
               "url": "https://juejin.cn/post/7721908500590739510",
-              "hot_value": "25 赞 · 1758 阅读",
+              "hot_value": "26 赞 · 1841 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 1
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 3,
               "title": "为什么大厂前端出来，在小公司反而干不下去？",
               "url": "https://juejin.cn/post/7722305708806176806",
-              "hot_value": "20 赞 · 1413 阅读",
+              "hot_value": "21 赞 · 1510 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 1
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 4,
               "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
               "url": "https://juejin.cn/post/7721649901454000164",
-              "hot_value": "10 赞 · 1430 阅读",
+              "hot_value": "10 赞 · 1507 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 2
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 5,
               "title": "为什么 AI 写的前端代码，一眼就能看出来？",
               "url": "https://juejin.cn/post/7721676198662340617",
-              "hot_value": "10 赞 · 1111 阅读",
+              "hot_value": "10 赞 · 1130 阅读",
               "category": "",
               "cover_img": "",
               "trend": "same",
@@ -1468,31 +1468,31 @@
               "rank": 6,
               "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
               "url": "https://juejin.cn/post/7722404239180300338",
-              "hot_value": "9 赞 · 922 阅读",
+              "hot_value": "10 赞 · 987 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 7,
               "title": "GPT-Ada 再次论证了大睡理论的合理性",
               "url": "https://juejin.cn/post/7722023331121135656",
-              "hot_value": "4 赞 · 1110 阅读",
+              "hot_value": "4 赞 · 1167 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 2
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 8,
               "title": "2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位",
               "url": "https://juejin.cn/post/7721960987288944666",
-              "hot_value": "10 赞 · 872 阅读",
+              "hot_value": "10 赞 · 1001 阅读",
               "category": "",
               "cover_img": "",
-              "trend": "up",
-              "rank_change": 10
+              "trend": "same",
+              "rank_change": 0
             }
           ]
         }
@@ -1507,7 +1507,7 @@
           "name": "Twitter/X",
           "icon": "🐦",
           "group": "overseas",
-          "updated_at": "2026-12-24T12:15:55",
+          "updated_at": "2026-12-24T17:36:15",
           "status": "healthy",
           "item_count": 20,
           "items": [
@@ -1515,17 +1515,17 @@
               "rank": 1,
               "title": "Merry Christmas Eve",
               "url": "https://twitter.com/search?q=Merry%20Christmas%20Eve",
-              "hot_value": "88K",
+              "hot_value": "202K",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "same",
+              "rank_change": 0
             },
             {
               "rank": 2,
-              "title": "#arizonatwt",
-              "url": "https://twitter.com/search?q=%23arizonatwt",
-              "hot_value": "",
+              "title": "Santa",
+              "url": "https://twitter.com/search?q=Santa",
+              "hot_value": "681K",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -1533,19 +1533,19 @@
             },
             {
               "rank": 3,
-              "title": "#lasvegastwt",
-              "url": "https://twitter.com/search?q=%23lasvegastwt",
-              "hot_value": "",
+              "title": "Feliz Navidad",
+              "url": "https://twitter.com/search?q=Feliz%20Navidad",
+              "hot_value": "224K",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 1
             },
             {
               "rank": 4,
-              "title": "Feliz Navidad",
-              "url": "https://twitter.com/search?q=Feliz%20Navidad",
-              "hot_value": "137K",
+              "title": "Happy Holidays",
+              "url": "https://twitter.com/search?q=Happy%20Holidays",
+              "hot_value": "313K",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -1553,8 +1553,8 @@
             },
             {
               "rank": 5,
-              "title": "#Northcarolinatwt",
-              "url": "https://twitter.com/search?q=%23Northcarolinatwt",
+              "title": "Christian Watson",
+              "url": "https://twitter.com/search?q=Christian%20Watson",
               "hot_value": "",
               "category": "",
               "cover_img": "",
@@ -1563,9 +1563,9 @@
             },
             {
               "rank": 6,
-              "title": "Nochebuena",
-              "url": "https://twitter.com/search?q=Nochebuena",
-              "hot_value": "36K",
+              "title": "#iskadiyebiri",
+              "url": "https://twitter.com/search?q=%23iskadiyebiri",
+              "hot_value": "",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -1573,19 +1573,19 @@
             },
             {
               "rank": 7,
-              "title": "#californiatwt",
-              "url": "https://twitter.com/search?q=%23californiatwt",
-              "hot_value": "14K",
+              "title": "Merry Xmas",
+              "url": "https://twitter.com/search?q=Merry%20Xmas",
+              "hot_value": "114K",
               "category": "",
               "cover_img": "",
-              "trend": "new",
-              "rank_change": null
+              "trend": "up",
+              "rank_change": 8
             },
             {
               "rank": 8,
-              "title": "Jisoo",
-              "url": "https://twitter.com/search?q=Jisoo",
-              "hot_value": "50K",
+              "title": "Arvell Reese",
+              "url": "https://twitter.com/search?q=Arvell%20Reese",
+              "hot_value": "",
               "category": "",
               "cover_img": "",
               "trend": "new",
@@ -1598,7 +1598,7 @@
   ],
   "rising_topics": [
     {
-      "title": "后会友期大结局集体破防",
+      "title": "PEL",
       "platform": "weibo",
       "platform_name": "微博热搜",
       "trend": "new",
@@ -1606,15 +1606,7 @@
       "rank_change": null
     },
     {
-      "title": "字节跳动 23.32 亿元上海再拿地，规划建筑面积超 10 万㎡，字节为何再布局上海？此番大动作释放哪些信号？",
-      "platform": "zhihu",
-      "platform_name": "知乎热榜",
-      "trend": "new",
-      "rank": 1,
-      "rank_change": null
-    },
-    {
-      "title": "中国经济无惧风浪挺立潮头",
+      "title": "赓续文明薪火 奋楫时代新程",
       "platform": "baidu",
       "platform_name": "百度热搜",
       "trend": "new",
@@ -1622,31 +1614,7 @@
       "rank_change": null
     },
     {
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "platform": "bilibili",
-      "platform_name": "B站热门",
-      "trend": "new",
-      "rank": 1,
-      "rank_change": null
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "platform": "hackernews",
-      "platform_name": "HackerNews",
-      "trend": "new",
-      "rank": 1,
-      "rank_change": null
-    },
-    {
-      "title": "纠结啊，到底该买油车还是电车？",
-      "platform": "v2ex",
-      "platform_name": "V2EX",
-      "trend": "new",
-      "rank": 1,
-      "rank_change": null
-    },
-    {
-      "title": "今晚24时油价将下调",
+      "title": "人民日报：“经济寒冬论”是流感病毒",
       "platform": "douyin",
       "platform_name": "抖音热榜",
       "trend": "new",
@@ -1654,7 +1622,7 @@
       "rank_change": null
     },
     {
-      "title": "长津湖战役远比电影更刺骨",
+      "title": "1.5厘米肺结节2年后确诊肺癌",
       "platform": "toutiao",
       "platform_name": "今日头条",
       "trend": "new",
@@ -1662,19 +1630,51 @@
       "rank_change": null
     },
     {
-      "title": "Merry Christmas Eve",
-      "platform": "twitter",
-      "platform_name": "Twitter/X",
+      "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+      "platform": "weixin",
+      "platform_name": "澎湃热榜",
       "trend": "new",
       "rank": 1,
       "rank_change": null
     },
     {
-      "title": "Fastdive",
-      "platform": "producthunt",
-      "platform_name": "Product Hunt",
+      "title": "PEL退票公告",
+      "platform": "weibo",
+      "platform_name": "微博热搜",
       "trend": "new",
-      "rank": 1,
+      "rank": 2,
+      "rank_change": null
+    },
+    {
+      "title": "国内机票价格大跳水",
+      "platform": "baidu",
+      "platform_name": "百度热搜",
+      "trend": "new",
+      "rank": 2,
+      "rank_change": null
+    },
+    {
+      "title": "沈腾·斯内普与魁地奇比赛",
+      "platform": "bilibili",
+      "platform_name": "B站热门",
+      "trend": "new",
+      "rank": 2,
+      "rank_change": null
+    },
+    {
+      "title": "The Hackintosh Is Back",
+      "platform": "hackernews",
+      "platform_name": "HackerNews",
+      "trend": "new",
+      "rank": 2,
+      "rank_change": null
+    },
+    {
+      "title": "北民大四学生回应高速救火",
+      "platform": "douyin",
+      "platform_name": "抖音热榜",
+      "trend": "new",
+      "rank": 2,
       "rank_change": null
     }
   ]
